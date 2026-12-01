@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Kenji
 
-**Software Engineer** building high-performance, resilient software by bridging native mobile architecture with modern AI engineering. My foundation is in low-level systems (C, C++, Assembly) and industrial automation, and today I architect scalable mobile apps and autonomous AI pipelines.
+**Software Engineer** building high-performance, resilient software by bridging native mobile architecture with modern AI engineering. My foundation is in low-level systems (C, C++, Assembly) and industrial automation, and today I specialize in developing scalable mobile applications and building autonomous AI pipelines, bringing together software architecture, hands-on development, and performance optimization.
 
 📍 [São Paulo, Brazil] · 🟢 Open to [freelance projects]
 
@@ -23,9 +23,9 @@
 
 ### 💼 What I Do
 
-- **Mobile Architecture (Android, iOS & KMP):** Kotlin (Jetpack Compose, Coroutines, Flow), Swift (SwiftUI) and Kotlin Multiplatform. I design modular MVI/Clean Architecture systems and centralize core domain logic into shared KMP modules.
-- **Quality & Delivery:** Raised automated test coverage from **55% to 88%** (JUnit, MockK) on banking and insurance features.
-- **AI Engineering & Automation:** Autonomous AI agents, RAG pipelines and microservices with Python, FastAPI, LangChain, n8n and MCP (Model Context Protocol).
+- **Mobile Engineering (Android,React Native,Flutter  & KMP):** Development of native and cross-platform mobile applications using Kotlin (Jetpack Compose, Coroutines, Flow), Swift (SwiftUI), and Kotlin Multiplatform. Hands-on experience implementing modular solutions with MVI and Clean Architecture, focusing on maintainable code, business logic reuse, and scalability.
+- **High-Impact Deliveries:** Increased automated test coverage from **55% to 88%** (JUnit, MockK) across banking and insurance projects. Developed high-security features, including Pix Protection, recognized with the Best Performance 2025 Gold Award.
+- **AI Engineering & Automation:** Developed AI agents, RAG pipelines, and microservices using Python, FastAPI, LangChain, n8n, and MCP (Model Context Protocol), focusing on integrating intelligent solutions and automating processes.
 
 ### 🤝 How I Can Help
 
@@ -37,17 +37,21 @@
 
 ### 🏆 Selected Work
 
-**Carrefour: Pix Transaction Protection** (Android, Kotlin)
+**Major Bank with more 250k downloads :** (Android, Kotlin)
 *Pix is Brazil's instant payment system.*
 - Built a critical payment security flow with Jetpack Compose and Clean Architecture/MVI, awarded **Best Performance 2025 (Gold)** for security and performance at the scale of millions of users
 - Took ownership of a delayed, high-priority Card Unlock Insurance feature, restructured the implementation plan and delivered on time under a reduced deadline
+- Migrate infrastructure for MVI , SOLID e Clean Architecture 
 
-**Drunwave: Flutter Application**
-- Led a caching initiative with Riverpod that eliminated unnecessary API calls, cutting screen load time by **[X%]**
+**Company International: Flutter Application**
+- I led a caching initiative using Riverpod that eliminated unnecessary API calls, reducing screen load times by leveraging stale data.
 
-**Atacadão (São Paulo): React Native**
-- Refactored architectural bottlenecks in a high-traffic app, reducing rendering overhead and optimizing state management **[add metric if you have one]**
+**Major Retailer (São Paulo): React Native**
+- I refactored architectural bottlenecks in a high-traffic application, reducing rendering overhead and optimizing state management by caching and paginating data before display, which brought the initial data loading time down to zero
 - Defined best practices and guidelines, and enabled internal teams through knowledge transfer
+
+**Quandac: React Native**
+- Migrated infrastructure API rest by Firestore, Firebase Authentication and Cloud Storage Firebase
 
 ---
 

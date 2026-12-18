@@ -2,7 +2,7 @@
 
 **Software Engineer** building high-performance, resilient software by bridging native mobile architecture with modern AI engineering. My foundation is in low-level systems (C, C++, Assembly) and industrial automation, and today I specialize in developing scalable mobile applications and building autonomous AI pipelines, bringing together software architecture, hands-on development, and performance optimization.
 
-📍 [São Paulo, Brazil] · 🟢 Open to [freelance projects]
+📍 Pouso Alegre, MG, Brazil · 🟢 Open to remote roles (CLT/PJ)
 
 ---
 
@@ -24,7 +24,7 @@
 ### 💼 What I Do
 
 - **Mobile Engineering (Android,React Native,Flutter  & KMP):** Development of native and cross-platform mobile applications using Kotlin (Jetpack Compose, Coroutines, Flow), Swift (SwiftUI), and Kotlin Multiplatform. Hands-on experience implementing modular solutions with MVI and Clean Architecture, focusing on maintainable code, business logic reuse, and scalability.
-- **High-Impact Deliveries:** Increased automated test coverage from **55% to 88%** (JUnit, MockK) across banking and insurance projects. Developed high-security features, including Pix Protection, recognized with the Best Performance 2025 Gold Award.
+- **High-Impact Deliveries:** Increased automated test coverage from **55% to 83%** (JUnit, MockK) across banking and insurance projects. Developed high-security features, including Pix Protection, recognized with the Best Performance 2025 Gold Award.
 - **AI Engineering & Automation:** Developed AI agents, RAG pipelines, and microservices using Python, FastAPI, LangChain, n8n, and MCP (Model Context Protocol), focusing on integrating intelligent solutions and automating processes.
 
 ### 🤝 How I Can Help
@@ -66,13 +66,13 @@
 ### 🤖 AI Projects
 
 - [**reflexion_agent_langgraph**](https://github.com/kenjimaeda54/reflexion_agent_langgraph): Research agent built with **LangGraph** using the Actor/Reflexion pattern. It answers a question, critiques its own answer, runs parallel web searches (Tavily) and rewrites the answer with numbered citations in a bounded loop. Pydantic schemas enforce structured output. *Python · LangGraph · LangChain · Pydantic · Tavily*
-- [**n8n_workflows**](https://github.com/kenjimaeda54/n8n_workflows): Collection of 27 n8n automations with AI agents, RAG over vector stores, MCP integrations and Telegram bots. Includes a finance assistant that logs and queries credit card spending in Google Sheets from text or voice messages. *n8n · OpenAI · RAG · MCP · Telegram · Google Sheets*
+- [**n8n_workflows**](https://github.com/kenjimaeda54/n8n_workflows): Collection of 33 n8n automations with AI agents, RAG over vector stores, MCP integrations and Telegram bots. Includes a finance assistant that logs and queries credit card spending in Google Sheets from text or voice messages. *n8n · OpenAI · RAG · MCP · Telegram · Google Sheets*
 
 ### 🌱 Currently
 
 - 🔭 Building AI agents with LangGraph (Reflexion pattern, tool use, RAG)
 - 📚 Learning Kotlin Multiplatform for shared domain logic across Android and iOS
-- 🤝 Open to remote freelance projects
+- 🤝 Open to remote roles (CLT/PJ) — Android/Kotlin, AI engineering and AI product/FDE
 ---
 
 ### 📫 Contact
